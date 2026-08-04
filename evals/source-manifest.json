@@ -19,7 +19,7 @@
     {
       "path": "references/agent-compatibility.md",
       "role": "responder",
-      "sha256": "7d6d9819e5efaf47aed476fcdf55cd3d68f037f05312e1946bbe653521a741eb"
+      "sha256": "eea713ec0e587c810f3c11e19c87b6e4898cf8ed0468a3b29bd72ff4ac5b32f5"
     },
     {
       "path": "references/allocation-model.md",
@@ -34,12 +34,12 @@
     {
       "path": "references/api-status.md",
       "role": "responder",
-      "sha256": "f67638b6ec4231f1483a517272eb9bc454c6ce62531888b0bc91cb465fa3244c"
+      "sha256": "a7836f0f9432878308d207a935bc07be5072cbe0e7678adf125e27ab6157d82e"
     },
     {
       "path": "references/api-workflow.md",
       "role": "responder",
-      "sha256": "2cbe21ad9a8ff201bee1be044566debfd3a27c96b4de3059629fe22edea0aba4"
+      "sha256": "be6c9b709f7e2667ae24eac54de04a2c1a5d2d4fbf474b191affc22ea1a732aa"
     },
     {
       "path": "references/aspect-ratio-delivery.md",
@@ -74,7 +74,7 @@
     {
       "path": "references/community-source-methodology.md",
       "role": "responder",
-      "sha256": "476f4b589f0d0b18257128c0306a94b48ea1389064c87f3589b46fcd03d4a644"
+      "sha256": "8bb558262afe478edcfa584d6aadf7e2b1c23e59b9e63b963add69ce241fee81"
     },
     {
       "path": "references/continuation-handoff.md",
@@ -114,7 +114,7 @@
     {
       "path": "references/eval-rubric.md",
       "role": "evaluator",
-      "sha256": "b0bef41783fd05dc24cb09ade62c24126ba69c1534dc12ae787ac4316dfbfcea"
+      "sha256": "10247feac85df8e5f59a13e2588ac4c28d17380f83a11adc6124e4142a4277c9"
     },
     {
       "path": "references/event-density.md",
@@ -134,7 +134,7 @@
     {
       "path": "references/field-observed-tips.md",
       "role": "responder",
-      "sha256": "179a1f081442667c48d80322db53b24cc9ba8e3d28862e4cf294dbff0a07cc7b"
+      "sha256": "7c26c2171d3200d80b977af3ea3a111cf7aab4159396588d6abc8937096b13ee"
     },
     {
       "path": "references/filter-vocab.md",
@@ -169,7 +169,7 @@
     {
       "path": "references/interview-starters.md",
       "role": "responder",
-      "sha256": "8223c3efccd860ef69e7b529cdaf56f82d7ad17c8e0a85fe8aff3bbbafd90af9"
+      "sha256": "c661d8990707850671f84080f7e72a1956123d58ba73a4a4502d5b6deea37303"
     },
     {
       "path": "references/json-schema.md",
@@ -299,12 +299,17 @@
     {
       "path": "references/model-name-map.md",
       "role": "responder",
-      "sha256": "8558a955ce122d542e3778526f6ba28bc5ff8f224112d23ece3074f17e5693fe"
+      "sha256": "815cce6d46eecaec2217d7c76be5cf737db0520575f5d3a7f562d1d5749850ef"
     },
     {
       "path": "references/multilingual-community-examples.md",
       "role": "responder",
-      "sha256": "60b4378ced62e5e90942c0446156fe0f40a9e7a1c999860bdbdb310e8196e2e2"
+      "sha256": "4d5da3b83718f12ee67e9ae775f2ec2fc8515ddc03afe9c7f462f46ec941dfb4"
+    },
+    {
+      "path": "references/multilingual-native-review.md",
+      "role": "responder",
+      "sha256": "214fb2dcf10ef24195ee16873f43b86b6edccf9bbda0c868b65f3bfeafec2e16"
     },
     {
       "path": "references/multishot-grammar.md",
@@ -314,12 +319,12 @@
     {
       "path": "references/platform-constraints.md",
       "role": "responder",
-      "sha256": "826cca7176426bb22a168c1b194c9ae9de7ee33fce8555a6d1ee951698d45ffd"
+      "sha256": "955b02a35b090cbec2358bc4e7ce19eac5233c9857f2edaff0c32dd33c7ff8b6"
     },
     {
       "path": "references/platform-surface-matrix.md",
       "role": "responder",
-      "sha256": "72f03c43634d1c506fd159aecb1fa1a1ec895d8d2d08439264ea8d2b807adf88"
+      "sha256": "44043bf4e933524e963ab4e0d19f05ae356e74d3995af0a9f6af61542e628ff9"
     },
     {
       "path": "references/pro-filmmaking-standards.md",
@@ -384,7 +389,7 @@
     {
       "path": "references/source-registry.md",
       "role": "responder",
-      "sha256": "f397997edd9d54a4d617639b713d51679ef87c16da4b6223a1cbdd08040604f3"
+      "sha256": "ee07eaa544b40fd8f0369813b9aa80e5cff9d365b20369a682dd58134e179925"
     },
     {
       "path": "references/storytelling-framework.md",
@@ -439,12 +444,12 @@
     {
       "path": "SKILL.md",
       "role": "root",
-      "sha256": "c0aa286c88ad7e5d478749602471537c485c1e341aaf4a3aebba696434906696"
+      "sha256": "627e6f58b21514fc65438d36893b4c593b5177bed47f57b6b02a4c9a2bee37df"
     },
     {
       "path": "scripts/eval_run.py",
       "role": "evaluator",
-      "sha256": "be817c3076639b212c6ab902d38779ae26f208b492e76a93fb0d3387d0efd0ff"
+      "sha256": "20943a6e4a35ef5af559b82bb21aa0333a7a6140c36e594e8e9750c32043c832"
     },
     {
       "path": "skills/seedance-antislop/SKILL.md",
@@ -479,17 +484,17 @@
     {
       "path": "skills/seedance-examples-ja/SKILL.md",
       "role": "responder",
-      "sha256": "de6483e7cc2837945fd28e301018291b98abf84b59800eb9412a0c0c2aa4baba"
+      "sha256": "f1ac8498697f40f9a4b78401868bc13a9b3154864f72cfa27c9e357db43618a0"
     },
     {
       "path": "skills/seedance-examples-ko/SKILL.md",
       "role": "responder",
-      "sha256": "b00d19ce6c81e045b8b270d87ca47c08d15b46472d4e8c6d0649644081508452"
+      "sha256": "19633d37bb759c8493d976744906ba2288351718f7fd1c064d3c52d87bdbf919"
     },
     {
       "path": "skills/seedance-examples-zh/SKILL.md",
       "role": "responder",
-      "sha256": "1a05696db490a48e9cea5d42bc81e2487eb481bc4030a098d074056e757d0db5"
+      "sha256": "51ddd2139b43ad3a272a2ac6347645c98dedf5f48b944f1a741d3e25380fcef2"
     },
     {
       "path": "skills/seedance-filter/SKILL.md",
@@ -499,12 +504,12 @@
     {
       "path": "skills/seedance-interview/SKILL.md",
       "role": "responder",
-      "sha256": "e0d450cb74961356c27ea20c05ef1471fec922f72f98bc820075f11b3efdf334"
+      "sha256": "cc6dd4994bc5df8c4c16c883b46fe03ba16b21cfc98b1d8b1a587c58be91e6b3"
     },
     {
       "path": "skills/seedance-interview-short/SKILL.md",
       "role": "responder",
-      "sha256": "62a71c608399c022a27be43ca31e2366dc07dce6a6cd3aad414be0f555d085aa"
+      "sha256": "a14ae92b52afd2903059d2eee6559ef73001abfbf66bc80341b5329508175f76"
     },
     {
       "path": "skills/seedance-lighting/SKILL.md",
@@ -564,27 +569,27 @@
     {
       "path": "skills/seedance-vocab-es/SKILL.md",
       "role": "responder",
-      "sha256": "da7a63da0cbe9387b151bca1ac792db7d17b0aba1179c34cb982cb2b39fbb1c3"
+      "sha256": "56f8d9a98606183eb716dc19c6c6caf7be107bc970db54a01f48c79b340c8468"
     },
     {
       "path": "skills/seedance-vocab-ja/SKILL.md",
       "role": "responder",
-      "sha256": "456f99de1b8ddf6829793d4cf106ad9c8828b858c25e76094caeabda640ac8a6"
+      "sha256": "eccce36c130efe126c25e16f312dd0794b88176a262d7944e5a828edb2fe9e25"
     },
     {
       "path": "skills/seedance-vocab-ko/SKILL.md",
       "role": "responder",
-      "sha256": "08699f5afa3c6904cc87e491167d622131132e7629ca013d9ca9f75cd5fd35cc"
+      "sha256": "15fcecae9550395abd2bfed959e40e970a3e5e619df676137261db85758bd817"
     },
     {
       "path": "skills/seedance-vocab-ru/SKILL.md",
       "role": "responder",
-      "sha256": "c0712c2063953e6842c3497400aec4c44e8db4a14cc61358b1d24d3389a864bb"
+      "sha256": "c7b5eee164753475387adb4eda410a0bf6736726f24a4ef449fac4e76171e079"
     },
     {
       "path": "skills/seedance-vocab-zh/SKILL.md",
       "role": "responder",
-      "sha256": "e77364130e73ec0c63bebb99cf56eda4569564d0c8d6bf27471c469984228d4e"
+      "sha256": "a24b47bdcafb54b990c7237e27693742c58fa7b50cc9841445fe7a3f5f00f3d2"
     }
   ]
 }

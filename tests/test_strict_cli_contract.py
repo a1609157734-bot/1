@@ -207,7 +207,7 @@ class StrictBehaviorTests(unittest.TestCase):
         self.assertEqual(normal.returncode, 0, normal.stdout + normal.stderr)
         self.assertIn("Continuity warnings", normal.stdout)
         self.assertEqual(strict.returncode, 1, strict.stdout + strict.stderr)
-        self.assertIn("transient pose changes", strict.stdout)
+        self.assertIn("transient character.pose changes", strict.stdout)
 
     def test_vocab_strict_adds_depth_requirements(self) -> None:
         minimal_vocab = """# Vocabulary
@@ -228,6 +228,20 @@ Avoid empty quality words.
             vocab.mkdir(parents=True)
             for language in ("en", "zh", "ru", "ja", "ko", "es"):
                 (vocab / f"{language}.md").write_text(minimal_vocab, encoding="utf-8")
+            for relative in (
+                "evals/multilingual-native-review.json",
+                "evals/multilingual-native-review-evidence.json",
+                "references/multilingual-native-review.md",
+                "skills/seedance-examples-zh/SKILL.md",
+                "skills/seedance-examples-ja/SKILL.md",
+                "skills/seedance-examples-ko/SKILL.md",
+                "docs/README.zh.md",
+                "docs/README.ja.md",
+                "docs/README.ko.md",
+            ):
+                destination = root / relative
+                destination.parent.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(ROOT / relative, destination)
             normal = run_script("vocab_schema_check.py", str(root))
             strict = run_script("vocab_schema_check.py", str(root), "--strict")
 

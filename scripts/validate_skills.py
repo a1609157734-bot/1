@@ -64,6 +64,7 @@ REQUIRED_REFERENCES = [
     "references/delivery-qc.md",
     "references/examples-by-mode.md",
     "references/multilingual-community-examples.md",
+    "references/multilingual-native-review.md",
     "references/platform-surface-matrix.md",
     "references/model-name-map.md",
     "references/first-last-frame-guide.md",
@@ -108,6 +109,7 @@ REQUIRED_FILES = [
     "CHANGELOG.md",
     "requirements-masthead.lock",
     "V6_SEQUENCE_PROMPT_COMPILER_MANIFEST.md",
+    "scripts/validate_repo.py",
     "scripts/validate_skills.py",
     "scripts/content_audit.py",
     "scripts/eval_schema_check.py",
@@ -131,6 +133,9 @@ REQUIRED_FILES = [
     "agents/openai.yaml",
     "evals/evals.json",
     "evals/generation-benchmark.json",
+    "evals/multilingual-native-review.json",
+    "evals/multilingual-native-review-evidence.json",
+    "tests/test_multilingual_native_review.py",
     "data/sources.seedance-2026-05-30.json",
     "data/community-patterns.seedance-2026-05-30.json",
     "data/generation-runs.example.jsonl",
@@ -857,6 +862,7 @@ def main() -> int:
             errors.append("evals/evals.json must contain at least 16 cases")
 
     for rel in [
+        "scripts/validate_repo.py",
         "scripts/validate_skills.py",
         "scripts/content_audit.py",
         "scripts/eval_schema_check.py",
